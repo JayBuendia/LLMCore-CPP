@@ -1,0 +1,6 @@
+/build/
+/.cache/
+/.DS_Store
+/llmcore_cli
+/llmcore_tests
+compile_commands.json
